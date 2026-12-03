@@ -1,0 +1,6 @@
+*.pem
+.Renviron
+.Rhistory
+.RData
+.Rproj.user/
+bilbasen_backup.sql

@@ -21,3 +21,11 @@ Med grænse 80 cm og støjregel 1 sekund tæller algoritmen 10, 9 og 10 personer
 
 ## Adgangskoder
 Adgangskoder ligger i `.Renviron` og er ikke med i repoet.
+
+## Arduino-kode
+- `distance_logger.ino` – måler afstanden hvert 0,2 sekund, gemmer målingerne som CSV på boardet og lader os downloade filen. Det er den, vi brugte til de tre forsøg.
+- `sensor_to_api.ino` – sender hver måling direkte til API'et på AWS med en GET-request. Den direkte forbindelse fra boardet til API'et blev ikke testet, fordi vi ikke længere havde adgang til boardet. I stedet sendte vi de indsamlede CSV-data til API'et med `send_til_api.R`.
+
+## Server og database
+- `server_opsaetning.md` – trin for trin-guide til, hvordan serveren blev sat op.
+- `schema.sql` – opretter databasen `iot` og tabellen `measurements`.

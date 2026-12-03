@@ -3,7 +3,7 @@
 En HC-SR04-sensor på en NodeMCU måler afstanden ned i en gang. Når afstanden falder under en grænse, går der en person forbi.
 
 ## Filer
-- `opgave1.1.R` – indlæser de tre kontrollerede forsøg, tester grænse og støjregel (grid search) og laver plots.
+- `opgave1.R` – indlæser de tre kontrollerede forsøg, tester grænse og støjregel (grid search) og laver plots.
 - `api.R` – plumber-API på AWS-serveren, der modtager målinger og gemmer dem i MySQL.
 - `send_til_api.R` – sender målingerne fra CSV-filerne til API'et, ligesom boardet ville gøre. Er kørt én gang – kør ikke igen.
 - `algoritme_fra_db.R` – henter målingerne fra MySQL og kører algoritmen på dem.
@@ -11,7 +11,7 @@ En HC-SR04-sensor på en NodeMCU måler afstanden ned i en gang. Når afstanden 
 - `plot_*.png` – figurerne i rapporten.
 
 ## Rækkefølge
-1. `opgave1.1.R`
+1. `opgave1.R`
 2. `api.R` (kører på serveren)
 3. `send_til_api.R`
 4. `algoritme_fra_db.R`

@@ -1,6 +1,3 @@
-
-
-
 # OBS: Er allerede kørt en gang. Kør ikke igen, ellers bliver målingerne dubleret i databasen.
 
 library(tidyverse)

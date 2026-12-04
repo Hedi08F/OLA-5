@@ -29,3 +29,12 @@ Adgangskoder ligger i `.Renviron` og er ikke med i repoet.
 ## Server og database
 - `server_opsaetning.md` – trin for trin-guide til, hvordan serveren blev sat op.
 - `schema.sql` – opretter databasen `iot` og tabellen `measurements`.
+
+
+## Opgave 3 – Spørgeskema og CLM
+Kør filerne i denne rækkefølge:
+1. `opgave3_1.R` – indlæser data og viser fordelingen af svarene på spørgsmålet om lån.
+2. `opgave3_2.R` – klargør data, undersøger de forklarende variable og estimerer CLM-modellerne.
+3. `opgave3_3.R` – viser medianbalancen for dårlige, neutrale og gode svar.
+
+

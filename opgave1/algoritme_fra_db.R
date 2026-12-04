@@ -4,7 +4,7 @@ library(RMariaDB)
 
 # Forbind til MySQL på AWS-serveren
 con <- dbConnect(MariaDB(),
-                 host = "51.21.167.88", port = 3306,
+                 host = Sys.getenv("AWS_HOST"), port = 3306,
                  user = "hedi", password = Sys.getenv("AWSPW"),
                  dbname = "iot")
 

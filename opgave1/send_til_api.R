@@ -4,7 +4,7 @@ library(tidyverse)
 library(httr)
 
 # Adressen på vores eget API på AWS-serveren
-api_url <- "http://51.21.167.88:8001/measurement"
+api_url <- paste0("http://", Sys.getenv("AWS_HOST"), ":8001/measurement")
 
 # Funktion: send alle målinger fra én fil til API'et, ligesom boardet gør
 send_fil <- function(fil, sensor) {

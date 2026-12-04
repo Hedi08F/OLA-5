@@ -38,7 +38,7 @@ void sendDistance(float distance, String timestamp) {
   HTTPClient http;
 
   //String url = "http://192.168.1.214:8001/measurement";
-  String url = "http://51.21.167.88:8001/measurement";  // vores server på AWS
+  String url = "http://DIN_SERVER_IP:8001/measurement";  // vores server på AWS (IP-adressen er skjult)
   url += "?distance_cm=";
   url += String(distance, 2);
   url += "&sensor_id=";

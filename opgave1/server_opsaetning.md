@@ -11,7 +11,7 @@ Fra Git Bash på egen computer:
 ```bash
 cd "/c/Users/45715/DALProject/OLA 5"
 chmod 400 DAL-OLA5-Key.pem
-ssh -o ServerAliveInterval=30 -i "DAL-OLA5-Key.pem" ubuntu@51.21.167.88
+ssh -o ServerAliveInterval=30 -i "DAL-OLA5-Key.pem" ubuntu@<serverens-IP>
 ```
 
 - `cd` går ind i mappen, hvor nøglefilen ligger.

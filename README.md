@@ -9,7 +9,12 @@ Repoet indeholder koden til alle tre opgaver, med en mappe pr. opgave:
 
 Åbn `OLA 5.Rproj`, så arbejdsmappen er hovedmappen, og stierne til `datasets/` virker.
 
-Adgangskoder ligger i `.Renviron` og er ikke med i repoet.
+Adgangskoder og serverens IP-adresse ligger i `.Renviron` (`LOCALPW`, `AWSPW` og `AWS_HOST`) og er ikke med i repoet.
+
+### R-pakker
+```r
+install.packages(c("tidyverse", "DBI", "RMariaDB", "httr", "plumber", "ordinal"))
+```
 
 ---
 
@@ -53,7 +58,13 @@ Scriptet scraper to søgninger på Bilbasen (VW ID.5 og ID.7) hver dag via cron 
 
 ## Opgave 3 – Spørgeskema og CLM
 
-Kør filerne i denne rækkefølge:
+Kør filerne fra hovedmappen i denne rækkefølge:
+```r
+source("opgave3/opgave3_1.R")
+source("opgave3/opgave3_2.R")
+source("opgave3/opgave3_3.R")
+```
+
 1. `opgave3_1.R` – indlæser data fra `datasets/` og viser fordelingen af svarene på spørgsmålet om lån.
 2. `opgave3_2.R` – klargør data, undersøger de forklarende variable og estimerer CLM-modellerne.
 3. `opgave3_3.R` – viser medianbalancen for dårlige, neutrale og gode svar.

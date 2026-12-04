@@ -37,7 +37,6 @@ void sendDistance(float distance, String timestamp) {
   WiFiClient client;
   HTTPClient http;
 
-  //String url = "http://192.168.1.214:8001/measurement";
   String url = "http://DIN_SERVER_IP:8001/measurement";  // vores server på AWS (IP-adressen er skjult)
   url += "?distance_cm=";
   url += String(distance, 2);
@@ -88,7 +87,7 @@ void testConnection() {
 
   Serial.println("Testing connection...");
 
-  if (client.connect("192.168.1.214", 8001)) {
+  if (client.connect("DIN_SERVER_IP", 8001)) {
     Serial.println("TCP connection successful!");
     client.stop();
   } else {

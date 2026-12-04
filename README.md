@@ -9,11 +9,12 @@ Repoet indeholder koden til alle tre opgaver, med en mappe pr. opgave:
 
 Åbn `OLA 5.Rproj`, så arbejdsmappen er hovedmappen, og stierne til `datasets/` virker.
 
-Adgangskoder og serverens IP-adresse ligger i `.Renviron` (`LOCALPW`, `AWSPW` og `AWS_HOST`) og er ikke med i repoet.
+Adgangskoder og serverens IP-adresse ligger i `.Renviron` (`LOCALPW`, `AWSPW` og `AWS_HOST` til opgave 1 og `MYSQL_PW` til opgave 2) og er ikke med i repoet.
 
 ### R-pakker
 ```r
-install.packages(c("tidyverse", "DBI", "RMariaDB", "httr", "plumber", "ordinal"))
+install.packages(c("tidyverse", "DBI", "RMariaDB", "RMySQL", "chromote",
+                   "rvest", "httr", "plumber", "ordinal"))
 ```
 
 ---
